@@ -1,4 +1,4 @@
-FROM ghcr.io/dockhippie/golang:1.27-arm64@sha256:5595753cd12cbe1c177db5a72604eb87f6075b12eb5de9f89f7c4c6613819784 AS build
+FROM ghcr.io/dockhippie/golang:1.27-arm64@sha256:8bd176c87bea63eba216598d583e1a7e9ae4dade39397873d0667214c5c4da0a AS build
 
 # renovate: datasource=github-tags depName=containrrr/watchtower
 ENV WATCHTOWER_VERSION=v1.7.1
