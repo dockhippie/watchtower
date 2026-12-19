@@ -1,4 +1,4 @@
-FROM ghcr.io/dockhippie/golang:1.27-arm@sha256:439571e7e9a089f9b397ba16ac59435bc8f2b65bf883f176485d060daba8ae10 AS build
+FROM ghcr.io/dockhippie/golang:1.27-arm@sha256:01e98b64cfb59afea96f1b82f0adbfd7f38b6ea664e423eecb3dd0219cea213a AS build
 
 # renovate: datasource=github-tags depName=containrrr/watchtower
 ENV WATCHTOWER_VERSION=v1.5.3
@@ -7,7 +7,7 @@ RUN git clone -b ${WATCHTOWER_VERSION} https://github.com/containrrr/watchtower.
   cd /srv/app/src && \
   GO111MODULE=on go install
 
-FROM ghcr.io/dockhippie/alpine:latest-arm@sha256:6055127fb0c1682b8a5cded7f614109833296bea623b3dad7dd113e782f94b96
+FROM ghcr.io/dockhippie/alpine:latest-arm@sha256:2f8ebbec53829024ddf1672c6991fcf53e1a68f286be552ac2818d10ac5a11f0
 
 WORKDIR /root
 CMD ["/usr/bin/container"]
